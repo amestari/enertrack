@@ -115,7 +115,7 @@ Database constraints also apply:
 ### Install
 
 ```bash
-git clone https://github.com/aymestari-ship-it/enertrack
+git clone https://github.com/amestari/enertrack
 cd enertrack
 npm install
 ```
